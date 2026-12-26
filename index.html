@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080808">
+  <title>3 Years of GTM Content - Sotiris Gianniris</title>
+  <meta name="description" content="10,172 LinkedIn posts from 35 GTM creators, scraped and classified. An interactive look at what earns engagement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./brand.css?v=portfolio-20261110">
+  <link rel="stylesheet" href="./project.css?v=editorial-layout-2">
+  <script src="./app.js?v=editorial-layout-2" defer></script>
+  <link rel="stylesheet" href="./covers.css?v=original-covers-1">
+</head>
+<body class="personal-page monochrome-site project-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-signature" href="https://sotirisgianniris.com/" aria-label="Sotiris Gianniris, landing">SG</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="https://sotirisgianniris.com/">landing</a><a href="https://sotirisgianniris.com/#about">me</a><a href="https://sotirisgianniris.com/#portfolio" aria-current="page">portfolio</a><a href="https://sotirisgianniris.com/#contact">contact</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-panel">
+      <header class="project-hero project-cover">
+        <img class="project-cover-image" src="./assets/content-research.jpg" srcset="./assets/content-research-800.jpg 800w, ./assets/content-research.jpg 1536w" sizes="(max-width: 700px) 100vw, 1440px" alt="" width="1536" height="1024" decoding="async" fetchpriority="high">
+        <p class="section-index">portfolio / 01 · research</p>
+        <h1>3 years of gtm content</h1>
+        <div class="project-intro">
+          <p class="project-lede">I scraped and classified 10,172 LinkedIn posts from 35 well-known GTM creators, September 2023 to September 2026, to see which kinds of posts earn engagement and which do not.</p>
+          <div class="project-stack"><span>tool stack</span><ul class="stack" aria-label="Tool stack"><li>Apify</li><li>Python</li><li>LLM classification</li><li>OCR</li></ul></div>
+        </div>
+      </header>
+
+      <dl class="project-stats" id="stats"></dl>
+
+
+      <section class="project-block" aria-labelledby="explore-title">
+        <div class="block-head">
+          <h2 id="explore-title">explore the corpus</h2>
+          <p>Group the posts, pick a metric, filter by format and year. Click a row to see its trend.</p>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Group by" id="group"></div>
+          <div class="seg" role="group" aria-label="Metric" id="metric"></div>
+        </div>
+        <div class="controls">
+          <div class="chips" role="group" aria-label="Format filter" id="formats"></div>
+          <label class="select">from <select id="from"></select></label>
+          <label class="select">to <select id="to"></select></label>
+          <label class="search"><span class="sr-only">Search categories</span><input id="q" type="search" placeholder="search categories…" autocomplete="off"></label>
+        </div>
+        <p class="filter-note" id="note" aria-live="polite"></p>
+        <ol class="bars" id="bars"></ol>
+      </section>
+
+      <section class="project-block" aria-labelledby="trend-title">
+        <div class="block-head">
+          <h2 id="trend-title">over time</h2>
+          <p id="trend-label">All posts in the current filter, by quarter.</p>
+        </div>
+        <div class="trend" id="trend" role="img"></div>
+        <div class="trend-axis" id="trend-axis"></div>
+      </section>
+
+      <section class="project-block" aria-labelledby="find-title">
+        <div class="block-head"><h2 id="find-title">what the data says</h2><p>Computed live from the same dataset.</p></div>
+        <ol class="findings" id="findings"></ol>
+      </section>
+
+      <section class="project-block" aria-labelledby="method-title">
+        <div class="block-head"><h2 id="method-title">how it was built</h2></div>
+        <ol class="method">
+          <li><b>scrape</b><span>10,210 posts pulled from 35 creator profiles with an Apify LinkedIn actor.</span></li>
+          <li><b>clean</b><span>Duplicates, group pages and empty posts removed: 10,172 posts kept.</span></li>
+          <li><b>read the images</b><span>Text inside images and carousels extracted with OCR, so the classifier sees what readers see.</span></li>
+          <li><b>classify</b><span>An LLM labels each post: content type, format, proof and call to action. A blind holdout check measured 90% accuracy.</span></li>
+        </ol>
+        <p class="fine">Engagement is reactions plus comments. It measures attention, not revenue. Creator names, captions and links are left out on purpose: this explorer ships anonymous category codes and engagement counts.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="personal-footer"><span>© 2026 Sotiris Gianniris</span><a href="https://sotirisgianniris.com/#portfolio">back to portfolio</a></footer>
+</body>
+</html>
