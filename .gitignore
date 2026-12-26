@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+work/
+data/posts/
+data/adjudications.json
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

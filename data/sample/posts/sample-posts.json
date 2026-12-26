@@ -1,0 +1,156 @@
+[
+  {
+    "id": "s001",
+    "author": {
+      "name": "Creator A",
+      "type": "person",
+      "id": "a"
+    },
+    "postedAt": {
+      "date": "2024-02-11"
+    },
+    "engagement": {
+      "likes": 120,
+      "comments": 34
+    },
+    "linkedinUrl": "https://example.com/posts/s001",
+    "content": "Most outbound fails before the first email is written.\n\nHere is the 4-step list build I use:\n1. Start from closed-won accounts.\n2. Pull lookalikes by headcount and tech stack.\n3. Drop anyone contacted in the last 90 days.\n4. Verify emails before upload.\n\nSave this for your next campaign."
+  },
+  {
+    "id": "s002",
+    "author": {
+      "name": "Creator B",
+      "type": "person",
+      "id": "b"
+    },
+    "postedAt": {
+      "date": "2024-06-03"
+    },
+    "engagement": {
+      "likes": 310,
+      "comments": 88
+    },
+    "linkedinUrl": "https://example.com/posts/s002",
+    "content": "We rebuilt our enrichment waterfall and cut cost per enriched lead by 41% in one quarter. Before: 3 providers called for every row. After: cheapest provider first, stop at first verified hit.",
+    "postImages": [
+      {
+        "url": "https://example.com/img/s002.png"
+      }
+    ]
+  },
+  {
+    "id": "s003",
+    "author": {
+      "name": "Creator C",
+      "type": "person",
+      "id": "c"
+    },
+    "postedAt": {
+      "date": "2025-01-20"
+    },
+    "engagement": {
+      "likes": 75,
+      "comments": 140
+    },
+    "linkedinUrl": "https://example.com/posts/s003",
+    "content": "I put together a 22-page guide on signal-based prospecting. Comment SIGNALS and I'll send it over.",
+    "document": {
+      "title": "Signal-based prospecting guide",
+      "totalPageCount": 22,
+      "transcribedDocumentUrl": "https://example.com/docs/s003.pdf"
+    }
+  },
+  {
+    "id": "s004",
+    "author": {
+      "name": "Creator D",
+      "type": "person",
+      "id": "d"
+    },
+    "postedAt": {
+      "date": "2025-05-09"
+    },
+    "engagement": {
+      "likes": 44,
+      "comments": 3
+    },
+    "linkedinUrl": "https://example.com/posts/s004",
+    "content": "Hot take: more tools will not fix a broken ICP."
+  },
+  {
+    "id": "s005",
+    "author": {
+      "name": "Creator E",
+      "type": "person",
+      "id": "e"
+    },
+    "postedAt": {
+      "date": "2025-09-15"
+    },
+    "engagement": {
+      "likes": 210,
+      "comments": 19
+    },
+    "linkedinUrl": "https://example.com/posts/s005",
+    "content": "Walkthrough of the workflow: export accounts from the CRM, enrich them in Clay, score with an LLM, push qualified rows to the sequencer.",
+    "postVideo": {
+      "url": "https://example.com/video/s005.mp4"
+    }
+  },
+  {
+    "id": "s006",
+    "author": {
+      "name": "Creator F",
+      "type": "person",
+      "id": "f"
+    },
+    "postedAt": {
+      "date": "2026-01-08"
+    },
+    "engagement": {
+      "likes": 18,
+      "comments": 1
+    },
+    "linkedinUrl": "https://example.com/posts/s006",
+    "content": "   "
+  },
+  {
+    "id": "s007",
+    "author": {
+      "name": "Example Company Page",
+      "type": "company",
+      "id": "g"
+    },
+    "postedAt": {
+      "date": "2026-02-02"
+    },
+    "engagement": {
+      "likes": 60,
+      "comments": 4
+    },
+    "linkedinUrl": "https://example.com/posts/s007",
+    "content": "Our team is hiring a GTM engineer. Link in comments."
+  },
+  {
+    "id": "s008",
+    "author": {
+      "name": "Creator A",
+      "type": "person",
+      "id": "a"
+    },
+    "postedAt": {
+      "date": "2026-03-19"
+    },
+    "engagement": {
+      "likes": 95,
+      "comments": 12
+    },
+    "linkedinUrl": "https://example.com/posts/s008",
+    "content": "Join us next Thursday for a live teardown of three real outbound campaigns. Register below.",
+    "postImages": [
+      {
+        "url": "https://example.com/img/s008.png"
+      }
+    ]
+  }
+]
